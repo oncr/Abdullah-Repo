@@ -1,14 +1,4 @@
 {
-  "inbounds": [
-    {
-      "type": "tun",
-      "tag": "tun-in",
-      "interface_name": "utun",
-      "address": ["172.19.0.1/30"],
-      "auto_route": true,
-      "strict_route": true
-    }
-  ],
   "outbounds": [
     {
       "type": "http",
@@ -16,9 +6,5 @@
       "server": "192.168.106.111",
       "server_port": 44355
     }
-  ],
-  "route": {
-    "final": "proxy",
-    "auto_detect_interface": true
-  }
+  ]
 }
